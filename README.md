@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="screenshot/SS-Logo.png"
+    src="screenshots/SS-Logo.png"
     width="200"
     height="200"
     alt="Logo Kelompok Anomali"
@@ -372,7 +372,7 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </p>
 
 <div align="center">
-  <img src="./screenshot/01-koneksi.png" width="750" alt="Koneksi API">
+  <img src="screenshots/01-koneksi.png" width="750" alt="Koneksi API">
 </div>
 
 <hr>
@@ -384,7 +384,7 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </p>
 
 <div align="center">
-  <img src="./screenshot/02-list.png" width="750" alt="Daftar Barang">
+  <img src="screenshots/02-list.png" width="750" alt="Daftar Barang">
 </div>
 
 <hr>
@@ -397,7 +397,7 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </p>
 
 <div align="center">
-  <img src="./screenshot/03-search-atau-detail.png" width="750" alt="Search atau Detail Barang">
+  <img src="screenshots/03-search-atau-detail.png" width="750" alt="Search atau Detail Barang">
 </div>
 
 <hr>
@@ -409,7 +409,7 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </p>
 
 <div align="center">
-  <img src="./screenshot/04-form-tambah.png" width="750" alt="Form Tambah Barang">
+  <img src="screenshots/04-form-tambah.png" width="750" alt="Form Tambah Barang">
 </div>
 
 <hr>
@@ -423,13 +423,13 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 <p><strong>Daftar barang setelah POST:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/05a-post-list.png" width="750" alt="Daftar Barang Setelah POST">
+  <img src="screenshots/05a-post-list.png" width="750" alt="Daftar Barang Setelah POST">
 </div>
 
 <p><strong>Logcat POST dengan respons HTTP 201:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/05b-post-logcat.png" width="750" alt="Logcat POST 201">
+  <img src="screenshots/05b-post-logcat.png" width="750" alt="Logcat POST 201">
 </div>
 
 <hr>
@@ -443,13 +443,13 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 <p><strong>Daftar barang setelah PUT:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/06a-put-list.png" width="750" alt="Daftar Barang Setelah PUT">
+  <img src="screenshots/06a-put-list.png" width="750" alt="Daftar Barang Setelah PUT">
 </div>
 
 <p><strong>Logcat PUT dengan respons HTTP 200:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/06b-put-logcat.png" width="750" alt="Logcat PUT 200">
+  <img src="screenshots/06b-put-logcat.png" width="750" alt="Logcat PUT 200">
 </div>
 
 <hr>
@@ -463,19 +463,19 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 <p><strong>Konfirmasi penghapusan barang:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/07a-delete-konfirmasi.png" width="750" alt="Konfirmasi Hapus Barang">
+  <img src="screenshots/07a-delete-konfirmasi.png" width="750" alt="Konfirmasi Hapus Barang">
 </div>
 
 <p><strong>Daftar barang setelah DELETE:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/07b-delete-list.png" width="750" alt="Daftar Barang Setelah DELETE">
+  <img src="screenshots/07b-delete-list.png" width="750" alt="Daftar Barang Setelah DELETE">
 </div>
 
 <p><strong>Logcat DELETE dengan respons HTTP 200:</strong></p>
 
 <div align="center">
-  <img src="./screenshot/07c-delete-logcat.png" width="750" alt="Logcat DELETE 200">
+  <img src="screenshots/07c-delete-logcat.png" width="750" alt="Logcat DELETE 200">
 </div>
 
 <hr>
@@ -488,7 +488,7 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </p>
 
 <div align="center">
-  <img src="./screenshot/08-gagal.png" width="750" alt="Pengujian Kondisi Gagal">
+  <img src="screenshots/08-gagal.png" width="750" alt="Pengujian Kondisi Gagal">
 </div>
 
 <hr>
