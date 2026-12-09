@@ -323,33 +323,84 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 
 <h3>7.1 Koneksi API</h3>
 
+
+<h2>7. DOKUMENTASI SCREENSHOT</h2>
+
+<p>
+    Screenshot pengujian aplikasi disimpan pada folder
+    <strong>screenshot</strong>.
+</p>
+
+<h3>7.1 Koneksi API</h3>
+
+<p>Bukti koneksi aplikasi Android dengan REST API.</p>
+
 <img src="./screenshot/01-koneksi.png" width="700" alt="Koneksi API">
 
 <h3>7.2 Daftar Barang</h3>
+
+<p>Tampilan daftar barang menggunakan RecyclerView.</p>
 
 <img src="./screenshot/02-list.png" width="700" alt="Daftar Barang">
 
 <h3>7.3 Search atau Detail</h3>
 
+<p>Bukti fitur pencarian atau detail barang.</p>
+
 <img src="./screenshot/03-search-atau-detail.png" width="700" alt="Search atau Detail">
 
 <h3>7.4 Form Tambah Barang</h3>
 
+<p>Tampilan form untuk menambahkan data barang.</p>
+
 <img src="./screenshot/04-form-tambah.png" width="700" alt="Form Tambah Barang">
 
-<h3>7.5 POST Berhasil</h3>
+<h3>7.5 POST Tambah Barang</h3>
 
-<img src="./screenshot/05-post-201.png" width="700" alt="POST Berhasil">
+<p>Bukti data barang berhasil ditambahkan dan daftar barang diperbarui.</p>
 
-<h3>7.6 PUT Berhasil</h3>
+<p><strong>Daftar barang setelah POST:</strong></p>
 
-<img src="./screenshot/06-put-200.png" width="700" alt="PUT Berhasil">
+<img src="./screenshot/05a-post-list.png" width="700" alt="Daftar Barang Setelah POST">
 
-<h3>7.7 DELETE Berhasil</h3>
+<p><strong>Logcat POST dengan respons HTTP 201:</strong></p>
 
-<img src="./screenshot/07-delete-200.png" width="700" alt="DELETE Berhasil">
+<img src="./screenshot/05b-post-logcat.png" width="700" alt="Logcat POST 201">
+
+<h3>7.6 PUT Edit Barang</h3>
+
+<p>Bukti data barang berhasil diperbarui.</p>
+
+<p><strong>Daftar barang setelah PUT:</strong></p>
+
+<img src="./screenshot/06a-put-list.png" width="700" alt="Daftar Barang Setelah PUT">
+
+<p><strong>Logcat PUT dengan respons HTTP 200:</strong></p>
+
+<img src="./screenshot/06b-put-logcat.png" width="700" alt="Logcat PUT 200">
+
+<h3>7.7 DELETE Hapus Barang</h3>
+
+<p>Bukti proses penghapusan data barang.</p>
+
+<p><strong>Konfirmasi penghapusan barang:</strong></p>
+
+<img src="./screenshot/07a-delete-konfirmasi.png" width="700" alt="Konfirmasi Hapus Barang">
+
+<p><strong>Daftar barang setelah DELETE:</strong></p>
+
+<img src="./screenshot/07b-delete-list.png" width="700" alt="Daftar Barang Setelah DELETE">
+
+<p><strong>Logcat DELETE dengan respons HTTP 200:</strong></p>
+
+<img src="./screenshot/07c-delete-logcat.png" width="700" alt="Logcat DELETE 200">
 
 <h3>7.8 Pengujian Gagal</h3>
+
+<p>
+    Bukti pengujian kondisi gagal untuk memastikan aplikasi
+    dapat menangani respons error dari REST API.
+</p>
 
 <img src="./screenshot/08-gagal.png" width="700" alt="Pengujian Gagal">
 
