@@ -1,7 +1,13 @@
 <div align="center">
 
 <div align="center">
-  <img src="screenshot/SS-Logo.png" width="200" alt="Logo Kelompok Anomali">
+  <img
+    src="screenshot/SS-Logo.png"
+    width="200"
+    height="200"
+    alt="Logo Kelompok Anomali"
+    style="border-radius: 50%;"
+  >
 </div>
 
   <h1>UAS PDCS ANDROID STUDIO</h1>
