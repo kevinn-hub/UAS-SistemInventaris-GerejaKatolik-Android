@@ -79,12 +79,12 @@
     <tr>
         <td>1</td>
         <td>REST API</td>
-        <td><a href="[LINK_GITHUB_API]">Repository API</a></td>
+        <td><a href="https://github.com/kevinn-hub/UTS-SistemInventaris-GerejaKatolik">Repository API</a></td>
     </tr>
     <tr>
         <td>2</td>
         <td>Android</td>
-        <td><a href="[LINK_GITHUB_ANDROID]">Repository Android</a></td>
+        <td><a href="https://github.com/kevinn-hub/UAS-SistemInventaris-GerejaKatolik-Android">Repository Android</a></td>
     </tr>
 </table>
 
