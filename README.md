@@ -1,12 +1,18 @@
+
 <div align="center">
 
-<h1>UAS PDCS ANDROID STUDIO</h1>
+<img
+src="./SS%20Logo.png"
+alt="Logo Kelompok Anomali"
+width="150"
+height="150"
+>
 
-<h2>SISTEM INVENTARIS GEREJA KATOLIK</h2>
+  <h1>UAS PDCS ANDROID STUDIO</h1>
+  <h2>SISTEM INVENTARIS GEREJA KATOLIK</h2>
 
-<p>
-  <strong>KELOMPOK ANOMALI</strong>
-</p>
+  <p><strong>KELOMPOK ANOMALI</strong></p>
+  <p>Aplikasi Android Berbasis REST API</p>
 
 </div>
 
@@ -57,13 +63,13 @@
 
 <p>
   Sistem Inventaris Gereja Katolik merupakan aplikasi Android
-  yang dikembangkan untuk mengelola data inventaris barang gereja.
-  Aplikasi ini dibuat menggunakan Kotlin di Android Studio dan
-  terhubung dengan REST API kelompok yang telah dikembangkan
-  pada UTS.
+  yang dikembangkan untuk membantu pengelolaan data inventaris
+  barang gereja. Aplikasi ini dibuat menggunakan bahasa
+  pemrograman Kotlin melalui Android Studio dan terhubung
+  dengan REST API kelompok yang telah dikembangkan pada UTS.
 </p>
 
-<p>Fitur utama aplikasi:</p>
+<h3>Fitur Aplikasi</h3>
 
 <ul>
   <li>Menampilkan seluruh data barang.</li>
@@ -93,7 +99,7 @@
       <td>REST API UTS</td>
       <td>
         <a href="https://github.com/kevinn-hub/UTS-SistemInventaris-GerejaKatolik">
-          UTS-SistemInventaris-GerejaKatolik
+          Repository REST API
         </a>
       </td>
     </tr>
@@ -102,7 +108,7 @@
       <td>Android UAS</td>
       <td>
         <a href="https://github.com/kevinn-hub/UAS-SistemInventaris-GerejaKatolik-Android">
-          UAS-SistemInventaris-GerejaKatolik-Android
+          Repository Android
         </a>
       </td>
     </tr>
@@ -114,13 +120,15 @@
 <h2>4. ENDPOINT REST API</h2>
 
 <p>
-  Aplikasi Android menggunakan REST API dari project kelompok
-  UTS sebagai sumber data.
+  Aplikasi Android menggunakan REST API dari repository
+  kelompok UTS sebagai sumber data.
 </p>
 
 <h3>4.1 Base Endpoint API</h3>
 
-<pre>http://localhost/UTS-SistemInventaris-GerejaKatolik/api/</pre>
+<pre>
+http://localhost/UTS-SistemInventaris-GerejaKatolik/api/
+</pre>
 
 <h3>4.2 Daftar Endpoint</h3>
 
@@ -164,32 +172,32 @@
   <tbody>
     <tr>
       <td>GET</td>
-      <td>barang.php</td>
+      <td><code>barang.php</code></td>
       <td>Mengambil seluruh data barang.</td>
     </tr>
     <tr>
       <td>GET</td>
-      <td>barang.php?search=keyword</td>
+      <td><code>barang.php?search=keyword</code></td>
       <td>Mencari data barang.</td>
     </tr>
     <tr>
       <td>GET</td>
-      <td>barang.php?id=1</td>
+      <td><code>barang.php?id=1</code></td>
       <td>Mengambil detail barang berdasarkan ID.</td>
     </tr>
     <tr>
       <td>POST</td>
-      <td>barang.php</td>
+      <td><code>barang.php</code></td>
       <td>Menambahkan data barang.</td>
     </tr>
     <tr>
       <td>PUT</td>
-      <td>barang.php?id=1</td>
+      <td><code>barang.php?id=1</code></td>
       <td>Mengubah data barang berdasarkan ID.</td>
     </tr>
     <tr>
       <td>DELETE</td>
-      <td>barang.php?id=1</td>
+      <td><code>barang.php?id=1</code></td>
       <td>Menghapus data barang berdasarkan ID.</td>
     </tr>
   </tbody>
@@ -200,8 +208,8 @@
 <h2>5. MAPPING FIELD API KE ANDROID</h2>
 
 <p>
-  Berikut pemetaan field dari REST API ke komponen yang digunakan
-  pada aplikasi Android.
+  Berikut pemetaan field REST API dengan komponen yang
+  digunakan pada aplikasi Android.
 </p>
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
@@ -277,11 +285,15 @@
 
 <h3>6.1 Package Name</h3>
 
-<pre>com.anomali.sisteminventarisgerejakatolik</pre>
+<pre>
+com.anomali.sisteminventarisgerejakatolik
+</pre>
 
 <h3>6.2 BASE_URL Emulator</h3>
 
-<pre>http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/</pre>
+<pre>
+http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
+</pre>
 
 <h3>6.3 Perangkat Pengujian</h3>
 
@@ -294,6 +306,12 @@
 <h3>6.4 Teknologi yang Digunakan</h3>
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
+  <thead>
+    <tr>
+      <th>Teknologi</th>
+      <th>Kegunaan</th>
+    </tr>
+  </thead>
   <tbody>
     <tr>
       <td>Kotlin</td>
@@ -340,15 +358,15 @@
 
 <p>
   Dokumentasi berikut memperlihatkan proses pengujian aplikasi
-  Android terhadap REST API. Seluruh gambar disimpan pada folder
-  <strong>screenshot</strong> di repository Android.
+  Android terhadap REST API. Seluruh gambar disimpan di dalam
+  folder <strong>screenshot</strong> pada repository Android.
 </p>
 
 <h3>7.1 Koneksi API</h3>
 
 <p>
-  Bukti aplikasi berhasil terhubung dengan REST API dan mengambil
-  data barang.
+  Bukti aplikasi berhasil terhubung dengan REST API dan
+  mengambil data barang.
 </p>
 
 <div align="center">
@@ -360,7 +378,7 @@
 <h3>7.2 Daftar Barang</h3>
 
 <p>
-  Tampilan daftar barang yang berhasil dimuat menggunakan RecyclerView.
+  Tampilan daftar barang yang dimuat menggunakan RecyclerView.
 </p>
 
 <div align="center">
@@ -372,8 +390,8 @@
 <h3>7.3 Search atau Detail Barang</h3>
 
 <p>
-  Bukti fitur pencarian barang atau pengambilan detail barang
-  berdasarkan ID.
+  Bukti fitur pencarian barang atau pengambilan detail
+  barang berdasarkan ID.
 </p>
 
 <div align="center">
@@ -463,8 +481,8 @@
 <h3>7.8 Pengujian Kondisi Gagal</h3>
 
 <p>
-  Bukti pengujian kondisi gagal untuk memastikan aplikasi dapat
-  menangani respons error dari REST API.
+  Bukti pengujian kondisi gagal untuk memastikan aplikasi
+  dapat menangani respons error dari REST API.
 </p>
 
 <div align="center">
@@ -480,7 +498,7 @@
   <li>Buka project menggunakan Android Studio.</li>
   <li>Jalankan Laragon.</li>
   <li>Aktifkan Apache dan MySQL.</li>
-  <li>Pastikan project REST API berada pada folder web server Laragon.</li>
+  <li>Pastikan project REST API berada di folder web server Laragon.</li>
   <li>Pastikan REST API dapat diakses melalui browser.</li>
   <li>Periksa BASE_URL pada file ApiConfig.kt.</li>
   <li>Jalankan Android Emulator.</li>
@@ -489,10 +507,11 @@
 
 <h3>BASE_URL untuk Android Emulator</h3>
 
-<pre>http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/</pre>
+<pre>
+http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
+</pre>
 
 <hr>
-
 
 <h2>9. PENGUJIAN KONDISI GAGAL</h2>
 
@@ -509,33 +528,29 @@
 </p>
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <tr>
-    <th align="left">Skenario</th>
-    <td>Menambahkan barang dengan kode barang duplikat.</td>
-  </tr>
-  <tr>
-    <th align="left">Method</th>
-    <td>POST</td>
-  </tr>
-  <tr>
-    <th align="left">Respons HTTP</th>
-    <td>409 Conflict</td>
-  </tr>
-  <tr>
-    <th align="left">Hasil</th>
-    <td>Data gagal ditambahkan karena kode barang sudah digunakan.</td>
-  </tr>
-  <tr>
-    <th align="left">Penanganan Android</th>
-    <td>Aplikasi menampilkan pesan kesalahan melalui Toast.</td>
-  </tr>
+  <tbody>
+    <tr>
+      <th align="left">Skenario</th>
+      <td>Menambahkan barang dengan kode barang duplikat.</td>
+    </tr>
+    <tr>
+      <th align="left">Method</th>
+      <td>POST</td>
+    </tr>
+    <tr>
+      <th align="left">Respons HTTP</th>
+      <td>409 Conflict</td>
+    </tr>
+    <tr>
+      <th align="left">Hasil</th>
+      <td>Data gagal ditambahkan karena kode barang sudah digunakan.</td>
+    </tr>
+    <tr>
+      <th align="left">Penanganan Android</th>
+      <td>Aplikasi menampilkan pesan kesalahan melalui Toast.</td>
+    </tr>
+  </tbody>
 </table>
-
-<p><strong>Bukti Pengujian:</strong></p>
-
-<div align="center">
-  <img src="./screenshot/08-gagal.png" width="750" alt="Pengujian Kode Barang Duplikat">
-</div>
 
 <p>
   Berdasarkan pengujian tersebut, aplikasi dapat menerima
@@ -543,14 +558,16 @@
   kesalahan kepada pengguna.
 </p>
 
+<p>
+  Bukti pengujian dapat dilihat pada bagian 7.8.
+</p>
+
 <hr>
 
 <div align="center">
 
 <h3>UAS PDCS ANDROID STUDIO</h3>
-
 <strong>KELOMPOK ANOMALI</strong>
-
-<p>SISTEM INVENTARIS GEREJA KATOLIK</p>
+  <p>SISTEM INVENTARIS GEREJA KATOLIK</p>
 
 </div>
