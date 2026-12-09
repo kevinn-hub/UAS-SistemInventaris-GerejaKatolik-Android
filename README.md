@@ -1,15 +1,11 @@
 <div align="center">
 
-<h1>UAS PRAKTIKUM CLIENT-SERVER</h1>
+<h1>UAS PDCS ANDROID STUDIO</h1>
 
 <h2>SISTEM INVENTARIS GEREJA KATOLIK</h2>
 
 <p>
   <strong>KELOMPOK ANOMALI</strong>
-</p>
-
-<p>
-  Aplikasi Android untuk Pengelolaan Data Inventaris Gereja Katolik
 </p>
 
 </div>
@@ -497,35 +493,61 @@
 
 <hr>
 
+
 <h2>9. PENGUJIAN KONDISI GAGAL</h2>
 
 <p>
   Pengujian kondisi gagal dilakukan untuk memastikan aplikasi
-  dapat menangani respons error yang diberikan oleh REST API.
+  dapat menangani kesalahan ketika data dikirim ke REST API.
+</p>
+
+<h3>9.1 Pengujian Kode Barang Duplikat</h3>
+
+<p>
+  Pengujian dilakukan dengan mencoba menambahkan barang
+  menggunakan kode barang yang sudah terdaftar di database.
 </p>
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <tbody>
-    <tr>
-      <th align="left">Kasus yang diuji</th>
-      <td>[ISI KASUS YANG BENAR-BENAR DIUJI]</td>
-    </tr>
-    <tr>
-      <th align="left">Respons HTTP</th>
-      <td>[ISI KODE RESPONS]</td>
-    </tr>
-    <tr>
-      <th align="left">Hasil pengujian</th>
-      <td>[JELASKAN HASIL DAN PENANGANAN ERROR DI APLIKASI]</td>
-    </tr>
-  </tbody>
+  <tr>
+    <th align="left">Skenario</th>
+    <td>Menambahkan barang dengan kode barang duplikat.</td>
+  </tr>
+  <tr>
+    <th align="left">Method</th>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <th align="left">Respons HTTP</th>
+    <td>409 Conflict</td>
+  </tr>
+  <tr>
+    <th align="left">Hasil</th>
+    <td>Data gagal ditambahkan karena kode barang sudah digunakan.</td>
+  </tr>
+  <tr>
+    <th align="left">Penanganan Android</th>
+    <td>Aplikasi menampilkan pesan kesalahan melalui Toast.</td>
+  </tr>
 </table>
+
+<p><strong>Bukti Pengujian:</strong></p>
+
+<div align="center">
+  <img src="./screenshot/08-gagal.png" width="750" alt="Pengujian Kode Barang Duplikat">
+</div>
+
+<p>
+  Berdasarkan pengujian tersebut, aplikasi dapat menerima
+  respons kegagalan dari REST API dan menampilkan pesan
+  kesalahan kepada pengguna.
+</p>
 
 <hr>
 
 <div align="center">
 
-<h3>UAS PRAKTIKUM CLIENT-SERVER</h3>
+<h3>UAS PDCS ANDROID STUDIO</h3>
 
 <strong>KELOMPOK ANOMALI</strong>
 
