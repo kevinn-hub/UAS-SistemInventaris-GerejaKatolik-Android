@@ -3,9 +3,9 @@
 
 <img
 src="./screenshot/SS-Logo.png"
-alt="Logo Kelompok Anomali"
 width="200"
 height="200"
+alt="Logo Kelompok Anomali"
 style="border-radius: 50%; object-fit: cover;"
 >
 
@@ -539,11 +539,11 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
       <td>POST</td>
     </tr>
     <tr>
-      <th align="left">Respons HTTP</th>
+      <th align="left">Respons HTTP yang Diharapkan</th>
       <td>409 Conflict</td>
     </tr>
     <tr>
-      <th align="left">Hasil</th>
+      <th align="left">Hasil yang Diharapkan</th>
       <td>Data gagal ditambahkan karena kode barang sudah digunakan.</td>
     </tr>
     <tr>
@@ -554,9 +554,8 @@ http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </table>
 
 <p>
-  Berdasarkan pengujian tersebut, aplikasi dapat menerima
-  respons kegagalan dari REST API dan menampilkan pesan
-  kesalahan kepada pengguna.
+  Setelah pengujian dilakukan, dokumentasikan respons HTTP
+  dan pesan kesalahan yang benar-benar ditampilkan aplikasi.
 </p>
 
 <p>
