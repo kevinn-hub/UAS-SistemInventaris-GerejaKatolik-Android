@@ -1,4 +1,4 @@
-<h1 align="center">UAS PRAKTIKUM CLIENT-SERVER</h1>
+<h1 align="center">UAS PDCS</h1>
 
 <h2 align="center">SISTEM INVENTARIS GEREJA KATOLIK</h2>
 
