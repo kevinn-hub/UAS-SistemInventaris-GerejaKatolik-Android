@@ -1,15 +1,5 @@
 <div align="center">
 
-<div align="center">
-  <img
-    src="screenshots/SS-Logo.png"
-    width="200"
-    height="200"
-    alt="Logo Kelompok Anomali"
-    style="border-radius: 50%;"
-  >
-</div>
-
   <h1>UAS PDCS ANDROID STUDIO</h1>
   <h2>SISTEM INVENTARIS GEREJA KATOLIK</h2>
 
