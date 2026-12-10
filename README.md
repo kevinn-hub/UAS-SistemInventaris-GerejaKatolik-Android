@@ -27,25 +27,25 @@
       <td align="center">1</td>
       <td>Leonard Kevin Fernando</td>
       <td>2511500012</td>
-      <td>Tema, ERD, database, endpoint API, BASE_URL, dan demo koneksi</td>
-    </tr>
-    <tr>
-      <td align="center">2</td>
-      <td>Randy</td>
-      <td>2511500038</td>
-      <td>[ISI TUGAS]</td>
-    </tr>
-    <tr>
-      <td align="center">3</td>
-      <td>Melvyn</td>
-      <td>2511500005</td>
-      <td>[ISI TUGAS]</td>
+      <td>Tema, ERD, database, endpoint API, BASE_URL, demo koneksi, README.md, dan screenshot</td>
     </tr>
     <tr>
       <td align="center">4</td>
       <td>Peter</td>
       <td>2511500036</td>
-      <td>[ISI TUGAS]</td>
+      <td>Fitur GET (list, search, detail), Adapter, dan RecyclerView</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>Randy</td>
+      <td>2511500038</td>
+      <td> Form POST, validasi input, dan demo HTTP 201/409/404.</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td>Melvyn</td>
+      <td>2511500005</td>
+      <td>Fitur PUT/DELETE, refresh data</td>
     </tr>
   </tbody>
 </table>
