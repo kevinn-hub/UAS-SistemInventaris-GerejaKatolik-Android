@@ -5,7 +5,6 @@
   <h2>SISTEM INVENTARIS GEREJA KATOLIK</h2>
 
   <p><strong>KELOMPOK ANOMALI</strong></p>
-  <p>Aplikasi Android Berbasis REST API</p>
 
 </div>
 
