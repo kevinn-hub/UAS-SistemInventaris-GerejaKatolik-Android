@@ -1,3 +1,4 @@
+
 <div align="center">
 
   <h1>UAS PDCS ANDROID STUDIO</h1>
@@ -51,109 +52,49 @@
 
 <hr>
 
-<h2>2. DESKRIPSI PROJECT</h2>
+<h2>2. REPOSITORY REST API</h2>
 
 <p>
-  Sistem Inventaris Gereja Katolik merupakan aplikasi Android
-  yang dikembangkan untuk membantu pengelolaan data inventaris
-  barang gereja. Aplikasi ini dibuat menggunakan bahasa
-  pemrograman Kotlin melalui Android Studio dan terhubung
-  dengan REST API kelompok yang telah dikembangkan pada UTS.
+  Aplikasi Android Sistem Inventaris Gereja Katolik menggunakan
+  REST API dari repository kelompok UTS.
 </p>
 
-<h3>Fitur Aplikasi</h3>
-
-<ul>
-  <li>Menampilkan seluruh data barang.</li>
-  <li>Mencari data barang berdasarkan keyword.</li>
-  <li>Melihat detail barang berdasarkan ID.</li>
-  <li>Menambahkan data barang.</li>
-  <li>Mengubah data barang.</li>
-  <li>Menghapus data barang dengan konfirmasi.</li>
-  <li>Mengambil data kategori dan lokasi untuk pilihan Spinner.</li>
-</ul>
-
-<hr>
-
-<h2>3. REPOSITORY PROJECT</h2>
-
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <thead>
-    <tr>
-      <th>No</th>
-      <th>Jenis Repository</th>
-      <th>Link GitHub</th>
-    </tr>
-  </thead>
   <tbody>
     <tr>
-      <td align="center">1</td>
-      <td>REST API UTS</td>
+      <th align="left">Repository REST API</th>
       <td>
         <a href="https://github.com/kevinn-hub/UTS-SistemInventaris-GerejaKatolik">
-          Repository REST API
+          UTS-SistemInventaris-GerejaKatolik
         </a>
       </td>
     </tr>
     <tr>
-      <td align="center">2</td>
-      <td>Android UAS</td>
+      <th align="left">Repository Android</th>
       <td>
         <a href="https://github.com/kevinn-hub/UAS-SistemInventaris-GerejaKatolik-Android">
-          Repository Android
+          UAS-SistemInventaris-GerejaKatolik-Android
         </a>
       </td>
     </tr>
-  </tbody>
-</table>
-
-<hr>
-
-<h2>4. ENDPOINT REST API</h2>
-
-<p>
-  Aplikasi Android menggunakan REST API dari repository
-  kelompok UTS sebagai sumber data.
-</p>
-
-<h3>4.1 Base Endpoint API</h3>
-
-<pre>
-http://localhost/UTS-SistemInventaris-GerejaKatolik/api/
-</pre>
-
-<h3>4.2 Daftar Endpoint</h3>
-
-<table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <thead>
     <tr>
-      <th>No</th>
-      <th>File Endpoint</th>
-      <th>Fungsi</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">1</td>
-      <td>barang.php</td>
-      <td>Endpoint utama untuk operasi CRUD barang.</td>
+      <th align="left">Endpoint Utama</th>
+      <td><code>api/barang.php</code></td>
     </tr>
     <tr>
-      <td align="center">2</td>
-      <td>kategori_barang.php</td>
-      <td>Mengambil data kategori barang.</td>
+      <th align="left">Endpoint Kategori</th>
+      <td><code>api/kategori_barang.php</code></td>
     </tr>
     <tr>
-      <td align="center">3</td>
-      <td>lokasi.php</td>
-      <td>Mengambil data lokasi barang.</td>
+      <th align="left">Endpoint Lokasi</th>
+      <td><code>api/lokasi.php</code></td>
     </tr>
   </tbody>
 </table>
 
-<h3>4.3 Operasi CRUD Barang</h3>
+<h3>Operasi Endpoint Utama</h3>
 
-<table border="1" cellpadding="10" cellspacing="0" width="100%">
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
   <thead>
     <tr>
       <th>Method</th>
@@ -164,394 +105,163 @@ http://localhost/UTS-SistemInventaris-GerejaKatolik/api/
   <tbody>
     <tr>
       <td>GET</td>
-      <td><code>barang.php</code></td>
-      <td>Mengambil seluruh data barang.</td>
+      <td><code>api/barang.php</code></td>
+      <td>Menampilkan daftar barang.</td>
     </tr>
     <tr>
       <td>GET</td>
-      <td><code>barang.php?search=keyword</code></td>
-      <td>Mencari data barang.</td>
+      <td><code>api/barang.php?search=keyword</code></td>
+      <td>Mencari barang.</td>
     </tr>
     <tr>
       <td>GET</td>
-      <td><code>barang.php?id=1</code></td>
-      <td>Mengambil detail barang berdasarkan ID.</td>
+      <td><code>api/barang.php?id=1</code></td>
+      <td>Menampilkan detail barang.</td>
     </tr>
     <tr>
       <td>POST</td>
-      <td><code>barang.php</code></td>
-      <td>Menambahkan data barang.</td>
+      <td><code>api/barang.php</code></td>
+      <td>Menambahkan barang.</td>
     </tr>
     <tr>
       <td>PUT</td>
-      <td><code>barang.php?id=1</code></td>
-      <td>Mengubah data barang berdasarkan ID.</td>
+      <td><code>api/barang.php?id=1</code></td>
+      <td>Mengubah barang.</td>
     </tr>
     <tr>
       <td>DELETE</td>
-      <td><code>barang.php?id=1</code></td>
-      <td>Menghapus data barang berdasarkan ID.</td>
+      <td><code>api/barang.php?id=1</code></td>
+      <td>Menghapus barang.</td>
     </tr>
   </tbody>
 </table>
 
 <hr>
 
-<h2>5. MAPPING FIELD API KE ANDROID</h2>
-
-<p>
-  Berikut pemetaan field REST API dengan komponen yang
-  digunakan pada aplikasi Android.
-</p>
+<h2>3. MAPPING FIELD API KE ANDROID</h2>
 
 <table border="1" cellpadding="10" cellspacing="0" width="100%">
   <thead>
     <tr>
       <th>No</th>
-      <th>Field API</th>
-      <th>Komponen Android</th>
-      <th>Keterangan</th>
+      <th>Jenis Field</th>
+      <th>Nama Field API</th>
+      <th>Penggunaan di Android</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">1</td>
-      <td>id_barang</td>
-      <td>Data ID</td>
-      <td>ID barang.</td>
+      <td>Field Utama</td>
+      <td><code>nama_barang</code></td>
+      <td>Menampilkan dan mengisi nama barang.</td>
     </tr>
     <tr>
       <td align="center">2</td>
-      <td>kode_barang</td>
-      <td>EditText</td>
-      <td>Kode barang.</td>
+      <td>Field Unik</td>
+      <td><code>kode_barang</code></td>
+      <td>Kode unik setiap barang.</td>
     </tr>
     <tr>
       <td align="center">3</td>
-      <td>nama_barang</td>
-      <td>EditText</td>
-      <td>Nama barang.</td>
+      <td>Foreign Key (FK)</td>
+      <td><code>id_kategori</code></td>
+      <td>Spinner menampilkan nama kategori dan mengirim ID kategori.</td>
     </tr>
     <tr>
       <td align="center">4</td>
-      <td>id_kategori</td>
-      <td>Spinner</td>
-      <td>Pilihan kategori barang.</td>
+      <td>Foreign Key (FK)</td>
+      <td><code>id_lokasi</code></td>
+      <td>Spinner menampilkan nama lokasi dan mengirim ID lokasi.</td>
     </tr>
     <tr>
       <td align="center">5</td>
-      <td>id_lokasi</td>
-      <td>Spinner</td>
-      <td>Pilihan lokasi barang.</td>
+      <td>Field Tambahan</td>
+      <td><code>jumlah</code></td>
+      <td>Menyimpan jumlah barang.</td>
     </tr>
     <tr>
       <td align="center">6</td>
-      <td>jumlah</td>
-      <td>EditText</td>
-      <td>Jumlah barang.</td>
-    </tr>
-    <tr>
-      <td align="center">7</td>
-      <td>kondisi</td>
-      <td>Spinner / EditText</td>
-      <td>Kondisi barang.</td>
-    </tr>
-    <tr>
-      <td align="center">8</td>
-      <td>nama_kategori</td>
-      <td>TextView</td>
-      <td>Nama kategori dari hasil JOIN.</td>
-    </tr>
-    <tr>
-      <td align="center">9</td>
-      <td>nama_lokasi</td>
-      <td>TextView</td>
-      <td>Nama lokasi dari hasil JOIN.</td>
+      <td>Field Tambahan</td>
+      <td><code>kondisi</code></td>
+      <td>Menyimpan kondisi barang.</td>
     </tr>
   </tbody>
 </table>
 
+<p>
+  Pada Spinner, aplikasi menampilkan nama kategori dan nama lokasi
+  kepada pengguna, tetapi mengirimkan ID kategori dan ID lokasi
+  ke REST API. Pada daftar barang, nama kategori dan nama lokasi
+  ditampilkan melalui hasil JOIN.
+</p>
+
 <hr>
 
-<h2>6. KONFIGURASI DAN TEKNOLOGI ANDROID</h2>
+<h2>4. BASE_URL DAN PERANGKAT PENGUJIAN</h2>
 
-<h3>6.1 Package Name</h3>
-
-<pre>
-com.anomali.sisteminventarisgerejakatolik
-</pre>
-
-<h3>6.2 BASE_URL Emulator</h3>
+<h3>4.1 BASE_URL Android Emulator</h3>
 
 <pre>
 http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
 </pre>
 
-<h3>6.3 Perangkat Pengujian</h3>
+<h3>4.2 Perangkat Pengujian</h3>
 
 <ul>
   <li>Android Studio Emulator.</li>
   <li>Pixel Emulator.</li>
   <li>Android API Level 33.</li>
+  <li>Server lokal menggunakan Laragon (Apache dan MySQL).</li>
 </ul>
 
-<h3>6.4 Teknologi yang Digunakan</h3>
-
-<table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <thead>
-    <tr>
-      <th>Teknologi</th>
-      <th>Kegunaan</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Kotlin</td>
-      <td>Bahasa pemrograman Android.</td>
-    </tr>
-    <tr>
-      <td>Android Studio</td>
-      <td>Lingkungan pengembangan aplikasi.</td>
-    </tr>
-    <tr>
-      <td>Retrofit</td>
-      <td>Komunikasi dengan REST API.</td>
-    </tr>
-    <tr>
-      <td>Gson</td>
-      <td>Konversi data JSON.</td>
-    </tr>
-    <tr>
-      <td>OkHttp Logging Interceptor</td>
-      <td>Melihat log komunikasi HTTP.</td>
-    </tr>
-    <tr>
-      <td>RecyclerView</td>
-      <td>Menampilkan daftar barang.</td>
-    </tr>
-    <tr>
-      <td>ViewBinding</td>
-      <td>Mengakses komponen layout.</td>
-    </tr>
-    <tr>
-      <td>Coroutines</td>
-      <td>Menjalankan proses asynchronous.</td>
-    </tr>
-    <tr>
-      <td>PHP dan MySQL</td>
-      <td>Backend dan database REST API.</td>
-    </tr>
-  </tbody>
-</table>
+<p>
+  Alamat <code>10.0.2.2</code> digunakan oleh Android Emulator
+  untuk mengakses server lokal pada komputer.
+</p>
 
 <hr>
 
-<h2>7. DOKUMENTASI SCREENSHOT PENGUJIAN</h2>
-
-<p>
-  Dokumentasi berikut memperlihatkan proses pengujian aplikasi
-  Android terhadap REST API. Seluruh gambar disimpan di dalam
-  folder <strong>screenshot</strong> pada repository Android.
-</p>
-
-<h3>7.1 Koneksi API</h3>
-
-<p>
-  Bukti aplikasi berhasil terhubung dengan REST API dan
-  mengambil data barang.
-</p>
-
-<div align="center">
-  <img src="screenshots/01-koneksi.png" width="750" alt="Koneksi API">
-</div>
-
-<hr>
-
-<h3>7.2 Daftar Barang</h3>
-
-<p>
-  Tampilan daftar barang yang dimuat menggunakan RecyclerView.
-</p>
-
-<div align="center">
-  <img src="screenshots/02-list.png" width="750" alt="Daftar Barang">
-</div>
-
-<hr>
-
-<h3>7.3 Search atau Detail Barang</h3>
-
-<p>
-  Bukti fitur pencarian barang atau pengambilan detail
-  barang berdasarkan ID.
-</p>
-
-<div align="center">
-  <img src="screenshots/03-search-atau-detail.png" width="750" alt="Search atau Detail Barang">
-</div>
-
-<hr>
-
-<h3>7.4 Form Tambah Barang</h3>
-
-<p>
-  Tampilan form tambah barang sebelum data dikirim ke REST API.
-</p>
-
-<div align="center">
-  <img src="screenshots/04-form-tambah.png" width="750" alt="Form Tambah Barang">
-</div>
-
-<hr>
-
-<h3>7.5 POST Tambah Barang</h3>
-
-<p>
-  Bukti proses penambahan data barang menggunakan method POST.
-</p>
-
-<p><strong>Daftar barang setelah POST:</strong></p>
-
-<div align="center">
-  <img src="screenshots/05a-post-list.png" width="750" alt="Daftar Barang Setelah POST">
-</div>
-
-<p><strong>Logcat POST dengan respons HTTP 201:</strong></p>
-
-<div align="center">
-  <img src="screenshots/05b-post-logcat.png" width="750" alt="Logcat POST 201">
-</div>
-
-<hr>
-
-<h3>7.6 PUT Edit Barang</h3>
-
-<p>
-  Bukti proses perubahan data barang menggunakan method PUT.
-</p>
-
-<p><strong>Daftar barang setelah PUT:</strong></p>
-
-<div align="center">
-  <img src="screenshots/06a-put-list.png" width="750" alt="Daftar Barang Setelah PUT">
-</div>
-
-<p><strong>Logcat PUT dengan respons HTTP 200:</strong></p>
-
-<div align="center">
-  <img src="screenshots/06b-put-logcat.png" width="750" alt="Logcat PUT 200">
-</div>
-
-<hr>
-
-<h3>7.7 DELETE Hapus Barang</h3>
-
-<p>
-  Bukti proses penghapusan data barang menggunakan method DELETE.
-</p>
-
-<p><strong>Konfirmasi penghapusan barang:</strong></p>
-
-<div align="center">
-  <img src="screenshots/07a-delete-konfirmasi.png" width="750" alt="Konfirmasi Hapus Barang">
-</div>
-
-<p><strong>Daftar barang setelah DELETE:</strong></p>
-
-<div align="center">
-  <img src="screenshots/07b-delete-list.png" width="750" alt="Daftar Barang Setelah DELETE">
-</div>
-
-<p><strong>Logcat DELETE dengan respons HTTP 200:</strong></p>
-
-<div align="center">
-  <img src="screenshots/07c-delete-logcat.png" width="750" alt="Logcat DELETE 200">
-</div>
-
-<hr>
-
-<h3>7.8 Pengujian Kondisi Gagal</h3>
-
-<p>
-  Bukti pengujian kondisi gagal untuk memastikan aplikasi
-  dapat menangani respons error dari REST API.
-</p>
-
-<div align="center">
-  <img src="screenshots/08-gagal.png" width="750" alt="Pengujian Kondisi Gagal">
-</div>
-
-<hr>
-
-<h2>8. CARA MENJALANKAN APLIKASI</h2>
+<h2>5. CARA MENJALANKAN APLIKASI</h2>
 
 <ol>
+  <li>Clone repository REST API dari GitHub.</li>
+  <li>Letakkan folder REST API di dalam folder web server Laragon.</li>
+  <li>Jalankan Laragon, kemudian aktifkan Apache dan MySQL.</li>
+  <li>Pastikan database dan REST API sudah tersedia.</li>
+  <li>Uji endpoint API melalui browser.</li>
   <li>Clone repository Android dari GitHub.</li>
-  <li>Buka project menggunakan Android Studio.</li>
-  <li>Jalankan Laragon.</li>
-  <li>Aktifkan Apache dan MySQL.</li>
-  <li>Pastikan project REST API berada di folder web server Laragon.</li>
-  <li>Pastikan REST API dapat diakses melalui browser.</li>
-  <li>Periksa BASE_URL pada file ApiConfig.kt.</li>
+  <li>Buka project Android menggunakan Android Studio.</li>
+  <li>Pastikan BASE_URL pada ApiConfig.kt sudah sesuai.</li>
   <li>Jalankan Android Emulator.</li>
   <li>Jalankan aplikasi melalui Android Studio.</li>
 </ol>
 
-<h3>BASE_URL untuk Android Emulator</h3>
-
-<pre>
-http://10.0.2.2/UTS-SistemInventaris-GerejaKatolik/api/
-</pre>
-
 <hr>
 
-<h2>9. PENGUJIAN KONDISI GAGAL</h2>
+<h2>6. DAFTAR SCREENSHOT PENGUJIAN</h2>
 
 <p>
-  Pengujian kondisi gagal dilakukan untuk memastikan aplikasi
-  dapat menangani kesalahan ketika data dikirim ke REST API.
+  Seluruh dokumentasi pengujian aplikasi disimpan di dalam
+  folder <strong>screenshots/</strong> pada repository Android.
 </p>
 
-<h3>9.1 Pengujian Kode Barang Duplikat</h3>
-
-<p>
-  Pengujian dilakukan dengan mencoba menambahkan barang
-  menggunakan kode barang yang sudah terdaftar di database.
-</p>
-
-<table border="1" cellpadding="10" cellspacing="0" width="100%">
-  <tbody>
-    <tr>
-      <th align="left">Skenario</th>
-      <td>Menambahkan barang dengan kode barang duplikat.</td>
-    </tr>
-    <tr>
-      <th align="left">Method</th>
-      <td>POST</td>
-    </tr>
-    <tr>
-      <th align="left">Respons HTTP yang Diharapkan</th>
-      <td>409 Conflict</td>
-    </tr>
-    <tr>
-      <th align="left">Hasil yang Diharapkan</th>
-      <td>Data gagal ditambahkan karena kode barang sudah digunakan.</td>
-    </tr>
-    <tr>
-      <th align="left">Penanganan Android</th>
-      <td>Aplikasi menampilkan pesan kesalahan melalui Toast.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>
-  Setelah pengujian dilakukan, dokumentasikan respons HTTP
-  dan pesan kesalahan yang benar-benar ditampilkan aplikasi.
-</p>
-
-<p>
-  Bukti pengujian dapat dilihat pada bagian 7.8.
-</p>
+<ul>
+  <li><strong>01-koneksi.png</strong> — Aplikasi berhasil terhubung ke server API.</li>
+  <li><strong>02-list.png</strong> — Menampilkan daftar barang yang diambil dari API.</li>
+  <li><strong>03-search.png</strong> — Menampilkan hasil pencarian barang berdasarkan keyword.</li>
+  <li><strong>04-form-tambah.png</strong> — Menampilkan form untuk menambah data barang baru.</li>
+  <li><strong>05a-post-201.png</strong> — Berhasil menambah data barang dengan kode respons HTTP 201.</li>
+  <li><strong>05b-toast-201.png</strong> — Menampilkan notifikasi bahwa barang berhasil ditambahkan.</li>
+  <li><strong>05c-list-setelah-refresh.png</strong> — Daftar barang sudah diperbarui setelah data baru ditambahkan.</li>
+  <li><strong>06a-form-edit.png</strong> — Menampilkan form untuk mengubah data barang.</li>
+  <li><strong>06b-put-200.png</strong> — Berhasil mengubah data barang dengan kode respons HTTP 200.</li>
+  <li><strong>06c-toast-berhasil-diupdate.png</strong> — Menampilkan notifikasi bahwa barang berhasil diperbarui.</li>
+  <li><strong>07a-dialog-konfirmasi-delete.png</strong> — Menampilkan dialog konfirmasi sebelum menghapus barang.</li>
+  <li><strong>07b-delete-200.png</strong> — Berhasil menghapus data barang dengan kode respons HTTP 200.</li>
+  <li><strong>07c-list-setelah-dihapus.png</strong> — Daftar barang sudah diperbarui setelah data dihapus.</li>
+  <li><strong>08-gagal.png</strong> — Pengujian gagal menambah barang karena kode barang sudah terdaftar sehingga server mengembalikan respons HTTP 409 Conflict.</li>
+</ul>
 
 <hr>
 
