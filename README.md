@@ -19,7 +19,7 @@
       <th>No</th>
       <th>Nama Anggota</th>
       <th>NIM</th>
-      <th>Tema, ERD, database, endpoint API, BASE_URL, dan demo koneksi</th>
+      <th>Pembagian Tugas</th>
     </tr>
   </thead>
   <tbody>
@@ -27,7 +27,7 @@
       <td align="center">1</td>
       <td>Leonard Kevin Fernando</td>
       <td>2511500012</td>
-      <td>[ISI TUGAS]</td>
+      <td>Tema, ERD, database, endpoint API, BASE_URL, dan demo koneksi</td>
     </tr>
     <tr>
       <td align="center">2</td>
