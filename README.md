@@ -19,7 +19,7 @@
       <th>No</th>
       <th>Nama Anggota</th>
       <th>NIM</th>
-      <th>Pembagian Tugas</th>
+      <th>Tema, ERD, database, endpoint API, BASE_URL, dan demo koneksi</th>
     </tr>
   </thead>
   <tbody>
